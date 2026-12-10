@@ -1,6 +1,6 @@
 ## Hi, I'm Faiz 👋
 
-A computer science student that is learning software development.
+A computer science graduate currently focusing in AI and Software Engineering.
 
 ## Github Statistics
 <p align="left">
