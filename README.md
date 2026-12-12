@@ -44,7 +44,7 @@ For my thesis I tested whether Qwen VL models can spot meterai and signatures on
 ## Github Statistics
 <p align="left">
 <a href="https://github.com/faizfhri">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=faizfhri&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-nu-ivory-64.vercel.app/api?username=faizfhri&show_icons=true&theme=gotham&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats-nu-ivory-64.vercel.app/api/top-langs/?username=faizfhri&layout=compact&theme=gotham"/>
 </a>
 </p>
